@@ -1,0 +1,16 @@
+;Altering this number will cause the app to overwrite this file with defaults
+Version 1
+
+[Tutorial]
+;Set to 1 to enable the first time time tutorial.
+;FirstTimeTutorialEnabled 1
+
+;Set to 1 if the user has chosen a tutorial level
+;HasChosenTutorialLevel 0
+
+;Set to 1 if you want to skip any instructional tutorial dialogs that show up at the start of an era.
+;SkipEraWelcomeTutorial 0
+
+;Player's experience level for tutorial prompts 0 = tutorial off, 2 = warnings only, 4 = tutorial on.
+;TutorialLevel 4
+

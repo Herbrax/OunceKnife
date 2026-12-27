@@ -1,0 +1,40 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate embedded fonts and help docs
+        run: |
+          python3 tools/gen_fonts.py
+          python3 tools/gen_preload.py
+          touch source/fonts_data.c source/preload_data.c include/preload_data.h
+
+      - name: Build ounce-devkit image
+        run: |
+          git clone --depth 1 https://github.com/ouncebrew/ounce-devkit /tmp/ounce-devkit
+          docker build -t ounce-devkit /tmp/ounce-devkit
+
+      - name: Build OunceKnife.nro
+        run: |
+          docker run --rm -v "$PWD:/build/OunceKnife" -w /build/OunceKnife ounce-devkit make
+
+      - name: Upload NRO
+        uses: actions/upload-artifact@v4
+        with:
+          name: OunceKnife
+          path: OunceKnife.nro
+          if-no-files-found: error

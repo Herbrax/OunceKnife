@@ -1,0 +1,249 @@
+;Altering this number will cause the app to overwrite this file with defaults
+Version 2
+
+[Accessibility]
+;Color blindness adapation type: 0 = none, 1 = Protanopia, 2 = Deuteranopia, 3 = Tritanopia.
+;ColorBlindAdaptation 0
+
+[Gameplay]
+;
+;Age 0
+
+;
+;AllPathsOn 0
+
+;
+;Attack 1
+
+;
+;AutoDeselect 0
+
+;Whether or not to automatically end a turn when no more actions are available. (0 = off)
+;AutoEndTurn 0
+
+;Forces the Production Panel to open in queue mode, 0 = off
+;AutoProdQueue 0
+
+;Number of turns between autosaves
+;AutoSaveFrequency 2
+
+;Number of autosaves to keep
+;AutoSaveKeepCount 3
+
+;Does the selection auto cycle to the next available unit? (0 = no, 1 = yes)
+;AutoUnitCycle 1
+
+;Modifies how fast the camera moves to the target location during 'look-at' events.
+;CameraLookAtTimeScale 1.000000
+
+;Whether or not to treat city range attacks as a turn blocking notification. (0 = not turn blocking)
+;CityRangeAttackTurnBlocking 1
+
+;
+;ClipCursor 1
+
+;
+;Difficulty 0
+
+;Removes the 'One More Turn' option after achieving a victory.
+;DisableOneMoreTurn 0
+
+;Enables always-on screen edge scrolling, 0 = off
+;EdgePan 0
+
+;Look at the local player's combat when not their turn. (0 = off, 1 = move camera, 2 = move and zoom camera
+;LookAtPlayerOffTurnCombat 1
+
+;The zoom level to use for player turn combat, 0.0 to 1.0
+;LookAtPlayerOffTurnCombatZoomLevel 0.500000
+
+;Look at the local player's combat on their turn. (0 = off, 1 = move camera, 2 = move and zoom camera
+;LookAtPlayerTurnCombat 2
+
+;The zoom level to use for player turn combat, 0.0 to 1.0
+;LookAtPlayerTurnCombatZoomLevel 0.230000
+
+;
+;MiniMapZoom 0
+
+;Set to 1 to see the path a unit will traverse.
+;MovementPathOn 1
+
+;
+;PlayVignettes 1
+
+;if the plot tooltip follows the mouse cursor (0 = off)
+;PlotToolTipFollowsMouse 1
+
+;Skips combat animations, 0 = off
+;QuickCombat 0
+
+;Skips movement animations, 0 = off
+;QuickMovement 0
+
+;
+;ShowMapGrid 1
+
+;
+;ShowMapLabelsDeserts 0
+
+;
+;ShowMapLabelsLakes 0
+
+;
+;ShowMapLabelsMountainRanges 0
+
+;
+;ShowMapLabelsNaturalWonders 1
+
+;
+;ShowMapLabelsOceans 1
+
+;
+;ShowMapLabelsRivers 1
+
+;
+;ShowMapLabelsSeas 1
+
+;
+;ShowMapLabelsVolcanoes 1
+
+;
+;ShowMapResources 1
+
+;
+;ShowMapYields 0
+
+;How the unit cycle determines the next closest unit to cycle to. 0 = Last closest, 1 = Closest of last two.
+;UnitCycleProximityType 0
+
+;After all other turn blocking actions have been taken, cycle thru units with movement points remaining. (0 = off)
+;UnitCycle_RemainingMoves 0
+
+[Interface]
+;Active cinematic view layout
+;ActiveCinematicLayout 0
+
+;Active city view layout
+;ActiveCityLayout 0
+
+;Active diplomacy view layout
+;ActiveDiplomacyLayout 0
+
+;Active resource allocation view layout
+;ActiveResourceAllocationLayout 0
+
+;Active specialists view layout
+;ActiveSpecialistsLayout 0
+
+;Active unit promotion view layout
+;ActiveUnitPromotionLayout 0
+
+;Active world view layout
+;ActiveWorldLayout 0
+
+;If the Adaptive Triggers of a DualSense controller are enabled
+;AdaptiveTriggersEnabled 1
+
+;Save an minimap image as part of the save information
+;AddMinimapSnapshotToSaves 1
+
+;The panning speed of the camera in percent (20-100).
+;CameraPanningSpeed 100
+
+;In-Game Clock format (0 for 12-hour, 1 for 24-hour)
+;ClockFormat 0
+
+;Last version the user accepted the copyright notice.
+;CopyrightAccept 
+
+;Speed at which the FOW is revealed. Lower numbers are faster.
+;FOWRevealSpeed 0.500000
+
+;EXPERIMENTAL! Force font rendering at a point size beyond what was authored.
+;FontSizeIncrease 0
+
+;If the camera should pan to the next turn blocking notification location automatically.
+;NotificationCameraPan 0
+
+;What happens after a client has readied up in a PlayByCloud game? 0 = Ask Me, 1 = Stay in Staging Room, 2 = Exit to Lobby
+;PlayByCloudClientReadyBehavior 0
+
+;What happens after a PlayByCloud turn is committed? 0 = Ask Me, 1 = Do Nothing, 2 = Exit to Main Menu
+;PlayByCloudEndTurnBehavior 0
+
+;Display unset PlayByCloud notifications reminder popup.
+;PlayByCloudNotifyRemind 1
+
+;List of PlayByCloud games that we have seen completed. Used by the UI. Do not alter!
+;PlayByCloudSeenCompleted 
+
+;Play reveal animation whenever a pride moment is unlocked.
+;PlayHistoricMomentAnimation 1
+
+;Which input algorithm 'mode' to use for the world's plot cursor. (Debug)
+;PlotCursorMode 0
+
+;Replaces the drag functionality of DragControls with click to drag behavior, 0 = off
+;ReplaceDragWithClick 0
+
+;If stats should be shown below the leaders' portraits in the HUD ribbon.
+;RibbonStats 0
+
+;If rumble is enabled.
+;RumbleEnabled 1
+
+;Sort type for Save Game list, 1 = By Last Modified, 2 = Alphabetical
+;SaveGameBrowseSortDefault 1
+
+;Sort type for Save Game list, 1 = Alphabetical, 2 = By Last Modified
+;SaveLoadSortDefault 2
+
+;Determine the speed multiplier for mouse wheel scrolling.
+;ScrollSpeed 1.500000
+
+;Has the user seen the PlayByCloud lobby?  Displays new-game-mode indicator if they have not looked at it yet.
+;SeenPlayByCloudLobby 0
+
+;The amount of time, in milliseconds, before displaying a tooltip.
+TooltipDelay 300
+
+;Enable user interface auto-scaling. While on UIGlobalScale will be disabled. 0 = off
+;UIAutoScale 1
+
+;UI font scale (0 = xsmall, 1 = small, 2 = medium, 3 = large, 4 = xlarge).
+;UIFontScale 2
+
+;Global user interface scale percent (50-400).
+;UIGlobalScale 100
+
+;Sort type for World Builder Map list, 1 = By Last Modified, 2 = Alphabetical
+;WorldBuilderMapBrowseSortDefault 1
+
+[Logging]
+;At which level to output debug messages. (0 = standard, 1 = detailed).
+;DebugUILoggingLevel 0
+
+;Game history logging level, 0 = off
+;GameHistoryLogLevel 0
+
+;Sequential Game history logging level, 0 = off
+;GameHistorySequentialLogLevel 0
+
+[Multiplayer]
+;Automatically download community made additional content when it is required to join a multiplayer game.
+;AutoModDownload 0
+
+;Player name used during local network games.
+;LANPlayerName 
+
+;Frequency of Play By Cloud turn change WebHooks. (0 = Send on local player's turn, 1 = Send on every player's turn.)
+;TurnWebHookFrequency 0
+
+;URL to send a simple, no-payload WebHook for Play By Cloud turn changes. See TurnWebHookFrequency for frequency setting. 
+;TurnWebHookURL 
+
+[Telemetry]
+;
+SettingsId 3DFEB6FDDA472D4491920FA48288DCC4
+

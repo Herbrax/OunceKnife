@@ -1,0 +1,12 @@
+build/
+dist/
+*.nro
+*.elf
+*.nacp
+*.map
+tools/host/ok_preview
+tools/*_preview
+tools/preview/*.ppm
+__pycache__/
+*.pyc
+sdmc:/

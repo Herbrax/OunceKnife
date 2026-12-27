@@ -1,0 +1,2 @@
+name = Civilization 7 - KaiHEN 23.0.1 261201 PERSIST
+title_id = 0100C3601518C000

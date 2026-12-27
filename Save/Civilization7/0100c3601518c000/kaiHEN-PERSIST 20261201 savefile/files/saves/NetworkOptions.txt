@@ -1,0 +1,20 @@
+;Altering this number will cause the app to overwrite this file with defaults
+Version 1
+
+[Logging]
+;Enable network message logging
+;NetMessageLogs 0
+
+[Network]
+;The Transport systems to enable for networking, listed in hierarchical order.  Can be any combination of:  Relay, Epic, Platform
+;ActiveTransports Relay
+
+;Play multiplayer with players on other platforms.
+;Crossplay 1
+
+;Show promotional content.
+Promotions 0
+
+;Steam Lobby Zone Setting
+;SteamLobbyZone 
+

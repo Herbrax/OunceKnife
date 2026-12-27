@@ -1,0 +1,1 @@
+Read-only source; destination checksum readback passed (SD or PC). Not a restore test.
